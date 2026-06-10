@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+ <html lang="es">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Mi Primera Página Web</title>
+     <!-- Aquí vamos a agregar estilos (CSS) -->
+     <style>
+         /* CSS: Define el diseño y colores */
+         body {
+             font-family: Arial, sans-serif;
+             max-width: 800px;
+             margin: 0 auto;
+             padding: 20px;
+             background-color: #f0f0f0;
+         }
+         h1 {
+             color: #2c3e50;
+             text-align: center;
+         }
+         .contenido {
+             background-color: white;
+             padding: 30px;
+             border-radius: 10px;
+             box-shadow: 0 0 10px rgba(0,0,0,0.1);
+         }
+         button {
+             background-color: #3498db;
+             color: white;
+             padding: 10px 20px;
+             border: none;
+             border-radius: 5px;
+             cursor: pointer;
+         }
+         button:hover {
+             background-color: #2980b9;
+         }
+     </style>
+ </head>
+ <body>
+     <!-- Contenido visible de la página -->
+     <h1>Hola, Bienvenido a Mi Página Web!</h1>
+     
+     <div class="contenido">
+         <p>Esta es mi primera página web creada con HTML y CSS.</p>
+         <img src="https://picsum.photos/800/400" alt="Imagen aleatoria" width="100%">
+         <br><br>
+         <button onclick="saludar()">Haz clic aquí!</button>
+     </div>
+     <!-- JavaScript: Agrega interactividad -->
+     <script>
+         // Función que se ejecuta cuando se hace clic en el botón
+         function saludar() {
+             let nombre = prompt("¿Cuál es tu nombre?");
+             if (nombre) {
+                 alert(`¡Hola ${nombre}! Espero que te guste mi página web 😊`);
+             }
+         }
+     </script>
+ </body>
+ </html>
